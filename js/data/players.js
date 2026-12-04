@@ -1,4 +1,4 @@
-export const playersLastUpdated = "2026-12-02T04:07:04Z";
+export const playersLastUpdated = "2026-12-04T15:44:12Z";
 
 export const playersSeason = 21;
 
@@ -3787,6 +3787,13 @@ export const playersDB = [
         "id": "7622",
         "name": "Robinho Junior",
         "team": "Genoa",
+        "role": "A",
+        "cost": 1
+    },
+    {
+        "id": "7159",
+        "name": "Skjellerup",
+        "team": "Sassuolo",
         "role": "A",
         "cost": 1
     },
