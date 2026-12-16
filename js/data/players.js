@@ -1,4 +1,4 @@
-export const playersLastUpdated = "2026-12-15T03:19:40Z";
+export const playersLastUpdated = "2026-12-16T02:50:59Z";
 
 export const playersSeason = 21;
 
@@ -9,13 +9,6 @@ export const playersDB = [
         "team": "Lazio",
         "role": "P",
         "cost": 70
-    },
-    {
-        "id": "5841",
-        "name": "Svilar",
-        "team": "Roma",
-        "role": "P",
-        "cost": 65
     },
     {
         "id": "133",
@@ -32,25 +25,18 @@ export const playersDB = [
         "cost": 60
     },
     {
+        "id": "5841",
+        "name": "Svilar",
+        "team": "Roma",
+        "role": "P",
+        "cost": 65
+    },
+    {
         "id": "4312",
         "name": "Maignan",
         "team": "Milan",
         "role": "P",
         "cost": 60
-    },
-    {
-        "id": "4964",
-        "name": "Vicario",
-        "team": "Juventus",
-        "role": "P",
-        "cost": 54
-    },
-    {
-        "id": "4360",
-        "name": "Caprile",
-        "team": "Cagliari",
-        "role": "P",
-        "cost": 26
     },
     {
         "id": "2170",
@@ -60,18 +46,11 @@ export const playersDB = [
         "cost": 23
     },
     {
-        "id": "4431",
-        "name": "Carnesecchi",
-        "team": "Atalanta",
+        "id": "4360",
+        "name": "Caprile",
+        "team": "Cagliari",
         "role": "P",
-        "cost": 20
-    },
-    {
-        "id": "6415",
-        "name": "Palmisani",
-        "team": "Frosinone",
-        "role": "P",
-        "cost": 24
+        "cost": 26
     },
     {
         "id": "6248",
@@ -81,18 +60,39 @@ export const playersDB = [
         "cost": 14
     },
     {
+        "id": "4964",
+        "name": "Vicario",
+        "team": "Juventus",
+        "role": "P",
+        "cost": 45
+    },
+    {
+        "id": "4431",
+        "name": "Carnesecchi",
+        "team": "Atalanta",
+        "role": "P",
+        "cost": 20
+    },
+    {
+        "id": "7411",
+        "name": "Daffara",
+        "team": "Parma",
+        "role": "P",
+        "cost": 11
+    },
+    {
+        "id": "6415",
+        "name": "Palmisani",
+        "team": "Frosinone",
+        "role": "P",
+        "cost": 24
+    },
+    {
         "id": "7332",
         "name": "Bijlow",
         "team": "Genoa",
         "role": "P",
         "cost": 10
-    },
-    {
-        "id": "6534",
-        "name": "Perri",
-        "team": "Torino",
-        "role": "P",
-        "cost": 7
     },
     {
         "id": "5116",
@@ -109,18 +109,18 @@ export const playersDB = [
         "cost": 12
     },
     {
+        "id": "6534",
+        "name": "Perri",
+        "team": "Torino",
+        "role": "P",
+        "cost": 7
+    },
+    {
         "id": "572",
         "name": "Meret",
         "team": "Napoli",
         "role": "P",
         "cost": 23
-    },
-    {
-        "id": "7411",
-        "name": "Daffara",
-        "team": "Parma",
-        "role": "P",
-        "cost": 11
     },
     {
         "id": "610",
@@ -137,18 +137,11 @@ export const playersDB = [
         "cost": 8
     },
     {
-        "id": "6344",
-        "name": "Sanchez Ro.",
-        "team": "Como",
-        "role": "P",
-        "cost": 1
-    },
-    {
         "id": "7301",
         "name": "Tornqvist",
         "team": "Monza",
         "role": "P",
-        "cost": 2
+        "cost": 1
     },
     {
         "id": "2521",
@@ -158,11 +151,25 @@ export const playersDB = [
         "cost": 8
     },
     {
+        "id": "4236",
+        "name": "Muric",
+        "team": "Sassuolo",
+        "role": "P",
+        "cost": 7
+    },
+    {
         "id": "6462",
         "name": "Okoye",
         "team": "Udinese",
         "role": "P",
         "cost": 5
+    },
+    {
+        "id": "6344",
+        "name": "Sanchez Ro.",
+        "team": "Como",
+        "role": "P",
+        "cost": 1
     },
     {
         "id": "6662",
@@ -172,37 +179,30 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "4236",
-        "name": "Muric",
-        "team": "Sassuolo",
+        "id": "4",
+        "name": "Sportiello",
+        "team": "Atalanta",
         "role": "P",
-        "cost": 7
-    },
-    {
-        "id": "6403",
-        "name": "Christensen O.",
-        "team": "Fiorentina",
-        "role": "P",
-        "cost": 1
+        "cost": 14
     },
     {
         "id": "4485",
         "name": "Thiam",
         "team": "Monza",
         "role": "P",
-        "cost": 6
-    },
-    {
-        "id": "4",
-        "name": "Sportiello",
-        "team": "Atalanta",
-        "role": "P",
-        "cost": 11
+        "cost": 7
     },
     {
         "id": "7172",
         "name": "Pessina Mas.",
         "team": "Bologna",
+        "role": "P",
+        "cost": 1
+    },
+    {
+        "id": "6403",
+        "name": "Christensen O.",
+        "team": "Fiorentina",
         "role": "P",
         "cost": 1
     },
@@ -466,18 +466,18 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "7181",
-        "name": "Wesley",
-        "team": "Roma",
-        "role": "D",
-        "cost": 95
-    },
-    {
         "id": "6869",
         "name": "Ramon",
         "team": "Como",
         "role": "D",
         "cost": 100
+    },
+    {
+        "id": "7181",
+        "name": "Wesley",
+        "team": "Roma",
+        "role": "D",
+        "cost": 95
     },
     {
         "id": "254",
@@ -491,7 +491,7 @@ export const playersDB = [
         "name": "Bremer",
         "team": "Juventus",
         "role": "D",
-        "cost": 75
+        "cost": 70
     },
     {
         "id": "4734",
@@ -508,13 +508,6 @@ export const playersDB = [
         "cost": 35
     },
     {
-        "id": "4807",
-        "name": "Hermoso",
-        "team": "Roma",
-        "role": "D",
-        "cost": 45
-    },
-    {
         "id": "6821",
         "name": "Hainaut",
         "team": "Venezia",
@@ -527,13 +520,6 @@ export const playersDB = [
         "team": "Como",
         "role": "D",
         "cost": 18
-    },
-    {
-        "id": "6531",
-        "name": "Jimenez A.",
-        "team": "Fiorentina",
-        "role": "D",
-        "cost": 31
     },
     {
         "id": "5620",
@@ -554,7 +540,14 @@ export const playersDB = [
         "name": "Mangas",
         "team": "Monza",
         "role": "D",
-        "cost": 27
+        "cost": 26
+    },
+    {
+        "id": "4807",
+        "name": "Hermoso",
+        "team": "Roma",
+        "role": "D",
+        "cost": 45
     },
     {
         "id": "4705",
@@ -562,6 +555,20 @@ export const playersDB = [
         "team": "Roma",
         "role": "D",
         "cost": 25
+    },
+    {
+        "id": "6531",
+        "name": "Jimenez A.",
+        "team": "Fiorentina",
+        "role": "D",
+        "cost": 31
+    },
+    {
+        "id": "6238",
+        "name": "Oyono A.",
+        "team": "Frosinone",
+        "role": "D",
+        "cost": 15
     },
     {
         "id": "5555",
@@ -578,41 +585,6 @@ export const playersDB = [
         "cost": 35
     },
     {
-        "id": "7220",
-        "name": "Belghali",
-        "team": "Torino",
-        "role": "D",
-        "cost": 20
-    },
-    {
-        "id": "6238",
-        "name": "Oyono A.",
-        "team": "Frosinone",
-        "role": "D",
-        "cost": 15
-    },
-    {
-        "id": "6217",
-        "name": "Bisseck",
-        "team": "Inter",
-        "role": "D",
-        "cost": 20
-    },
-    {
-        "id": "5498",
-        "name": "Casale",
-        "team": "Bologna",
-        "role": "D",
-        "cost": 12
-    },
-    {
-        "id": "7469",
-        "name": "Bracaglia",
-        "team": "Frosinone",
-        "role": "D",
-        "cost": 15
-    },
-    {
         "id": "7012",
         "name": "Provstgaard",
         "team": "Lazio",
@@ -625,6 +597,34 @@ export const playersDB = [
         "team": "Lazio",
         "role": "D",
         "cost": 29
+    },
+    {
+        "id": "7599",
+        "name": "Lulli",
+        "team": "Roma",
+        "role": "D",
+        "cost": 26
+    },
+    {
+        "id": "7220",
+        "name": "Belghali",
+        "team": "Torino",
+        "role": "D",
+        "cost": 20
+    },
+    {
+        "id": "5498",
+        "name": "Casale",
+        "team": "Bologna",
+        "role": "D",
+        "cost": 12
+    },
+    {
+        "id": "6217",
+        "name": "Bisseck",
+        "team": "Inter",
+        "role": "D",
+        "cost": 20
     },
     {
         "id": "4317",
@@ -641,11 +641,11 @@ export const playersDB = [
         "cost": 31
     },
     {
-        "id": "7599",
-        "name": "Lulli",
-        "team": "Roma",
+        "id": "7469",
+        "name": "Bracaglia",
+        "team": "Frosinone",
         "role": "D",
-        "cost": 26
+        "cost": 15
     },
     {
         "id": "6989",
@@ -655,6 +655,13 @@ export const playersDB = [
         "cost": 17
     },
     {
+        "id": "4751",
+        "name": "Tomori",
+        "team": "Milan",
+        "role": "D",
+        "cost": 12
+    },
+    {
         "id": "4409",
         "name": "Rrahmani",
         "team": "Napoli",
@@ -662,25 +669,25 @@ export const playersDB = [
         "cost": 38
     },
     {
-        "id": "6537",
-        "name": "Goglichidze",
-        "team": "Monza",
+        "id": "6631",
+        "name": "Ghilardi",
+        "team": "Roma",
         "role": "D",
-        "cost": 5
+        "cost": 12
     },
     {
-        "id": "5675",
-        "name": "Theate",
-        "team": "Bologna",
-        "role": "D",
-        "cost": 11
-    },
-    {
-        "id": "4159",
-        "name": "Akanji",
-        "team": "Inter",
+        "id": "6021",
+        "name": "Abankwah",
+        "team": "Udinese",
         "role": "D",
         "cost": 15
+    },
+    {
+        "id": "4952",
+        "name": "Monterisi",
+        "team": "Frosinone",
+        "role": "D",
+        "cost": 9
     },
     {
         "id": "2120",
@@ -690,13 +697,6 @@ export const playersDB = [
         "cost": 28
     },
     {
-        "id": "5831",
-        "name": "Gatti",
-        "team": "Juventus",
-        "role": "D",
-        "cost": 11
-    },
-    {
         "id": "5022",
         "name": "Pavlovic",
         "team": "Milan",
@@ -704,11 +704,60 @@ export const playersDB = [
         "cost": 40
     },
     {
-        "id": "4751",
-        "name": "Tomori",
-        "team": "Milan",
+        "id": "5851",
+        "name": "Doig",
+        "team": "Sassuolo",
         "role": "D",
         "cost": 12
+    },
+    {
+        "id": "6537",
+        "name": "Goglichidze",
+        "team": "Monza",
+        "role": "D",
+        "cost": 7
+    },
+    {
+        "id": "5675",
+        "name": "Theate",
+        "team": "Bologna",
+        "role": "D",
+        "cost": 11
+    },
+    {
+        "id": "4433",
+        "name": "Zortea",
+        "team": "Bologna",
+        "role": "D",
+        "cost": 14
+    },
+    {
+        "id": "4159",
+        "name": "Akanji",
+        "team": "Inter",
+        "role": "D",
+        "cost": 15
+    },
+    {
+        "id": "5831",
+        "name": "Gatti",
+        "team": "Juventus",
+        "role": "D",
+        "cost": 7
+    },
+    {
+        "id": "4976",
+        "name": "Kalulu",
+        "team": "Juventus",
+        "role": "D",
+        "cost": 20
+    },
+    {
+        "id": "7238",
+        "name": "Kouadio",
+        "team": "Monza",
+        "role": "D",
+        "cost": 14
     },
     {
         "id": "2816",
@@ -725,13 +774,6 @@ export const playersDB = [
         "cost": 30
     },
     {
-        "id": "5851",
-        "name": "Doig",
-        "team": "Sassuolo",
-        "role": "D",
-        "cost": 12
-    },
-    {
         "id": "6495",
         "name": "Comuzzo",
         "team": "Torino",
@@ -739,46 +781,11 @@ export const playersDB = [
         "cost": 12
     },
     {
-        "id": "6021",
-        "name": "Abankwah",
-        "team": "Udinese",
-        "role": "D",
-        "cost": 15
-    },
-    {
-        "id": "4433",
-        "name": "Zortea",
-        "team": "Bologna",
-        "role": "D",
-        "cost": 14
-    },
-    {
-        "id": "4976",
-        "name": "Kalulu",
-        "team": "Juventus",
-        "role": "D",
-        "cost": 20
-    },
-    {
-        "id": "5838",
-        "name": "Birindelli",
-        "team": "Monza",
-        "role": "D",
-        "cost": 12
-    },
-    {
-        "id": "6631",
-        "name": "Ghilardi",
-        "team": "Roma",
-        "role": "D",
-        "cost": 12
-    },
-    {
-        "id": "6893",
-        "name": "Kempf",
+        "id": "6867",
+        "name": "Valle",
         "team": "Como",
         "role": "D",
-        "cost": 11
+        "cost": 23
     },
     {
         "id": "6320",
@@ -788,11 +795,11 @@ export const playersDB = [
         "cost": 11
     },
     {
-        "id": "4817",
-        "name": "Pedraza",
-        "team": "Lazio",
+        "id": "4502",
+        "name": "Gallo",
+        "team": "Lecce",
         "role": "D",
-        "cost": 7
+        "cost": 11
     },
     {
         "id": "5739",
@@ -802,11 +809,18 @@ export const playersDB = [
         "cost": 14
     },
     {
-        "id": "7238",
-        "name": "Kouadio",
+        "id": "5838",
+        "name": "Birindelli",
         "team": "Monza",
         "role": "D",
-        "cost": 11
+        "cost": 13
+    },
+    {
+        "id": "5862",
+        "name": "Valeri",
+        "team": "Parma",
+        "role": "D",
+        "cost": 18
     },
     {
         "id": "6642",
@@ -814,27 +828,6 @@ export const playersDB = [
         "team": "Torino",
         "role": "D",
         "cost": 13
-    },
-    {
-        "id": "5010",
-        "name": "Ismajli",
-        "team": "Torino",
-        "role": "D",
-        "cost": 9
-    },
-    {
-        "id": "4375",
-        "name": "Terzic",
-        "team": "Frosinone",
-        "role": "D",
-        "cost": 5
-    },
-    {
-        "id": "6047",
-        "name": "Ehizibue",
-        "team": "Genoa",
-        "role": "D",
-        "cost": 9
     },
     {
         "id": "2404",
@@ -848,21 +841,14 @@ export const playersDB = [
         "name": "Bellanova",
         "team": "Atalanta",
         "role": "D",
-        "cost": 18
+        "cost": 21
     },
     {
-        "id": "7175",
-        "name": "Joao Mario",
-        "team": "Fiorentina",
+        "id": "6893",
+        "name": "Kempf",
+        "team": "Como",
         "role": "D",
-        "cost": 10
-    },
-    {
-        "id": "4952",
-        "name": "Monterisi",
-        "team": "Frosinone",
-        "role": "D",
-        "cost": 9
+        "cost": 11
     },
     {
         "id": "5750",
@@ -872,32 +858,18 @@ export const playersDB = [
         "cost": 22
     },
     {
-        "id": "4502",
-        "name": "Gallo",
-        "team": "Lecce",
+        "id": "4817",
+        "name": "Pedraza",
+        "team": "Lazio",
         "role": "D",
-        "cost": 11
+        "cost": 7
     },
     {
-        "id": "1852",
-        "name": "Spinazzola",
-        "team": "Napoli",
+        "id": "5010",
+        "name": "Ismajli",
+        "team": "Torino",
         "role": "D",
-        "cost": 11
-    },
-    {
-        "id": "5862",
-        "name": "Valeri",
-        "team": "Parma",
-        "role": "D",
-        "cost": 18
-    },
-    {
-        "id": "6956",
-        "name": "Solet",
-        "team": "Udinese",
-        "role": "D",
-        "cost": 11
+        "cost": 9
     },
     {
         "id": "5641",
@@ -907,6 +879,13 @@ export const playersDB = [
         "cost": 15
     },
     {
+        "id": "4375",
+        "name": "Terzic",
+        "team": "Frosinone",
+        "role": "D",
+        "cost": 5
+    },
+    {
         "id": "7563",
         "name": "Favasuli",
         "team": "Napoli",
@@ -914,25 +893,18 @@ export const playersDB = [
         "cost": 8
     },
     {
-        "id": "7564",
-        "name": "Leysen F.",
-        "team": "Sassuolo",
+        "id": "6047",
+        "name": "Ehizibue",
+        "team": "Genoa",
         "role": "D",
-        "cost": 3
-    },
-    {
-        "id": "2525",
-        "name": "Darmian",
-        "team": "Bologna",
-        "role": "D",
-        "cost": 11
+        "cost": 9
     },
     {
         "id": "5526",
         "name": "Scalvini",
         "team": "Atalanta",
         "role": "D",
-        "cost": 16
+        "cost": 18
     },
     {
         "id": "7274",
@@ -942,11 +914,11 @@ export const playersDB = [
         "cost": 12
     },
     {
-        "id": "6867",
-        "name": "Valle",
-        "team": "Como",
+        "id": "7175",
+        "name": "Joao Mario",
+        "team": "Fiorentina",
         "role": "D",
-        "cost": 23
+        "cost": 10
     },
     {
         "id": "7467",
@@ -954,13 +926,6 @@ export const playersDB = [
         "team": "Frosinone",
         "role": "D",
         "cost": 12
-    },
-    {
-        "id": "5514",
-        "name": "Vasquez",
-        "team": "Genoa",
-        "role": "D",
-        "cost": 18
     },
     {
         "id": "2514",
@@ -974,21 +939,21 @@ export const playersDB = [
         "name": "Celik",
         "team": "Juventus",
         "role": "D",
-        "cost": 11
+        "cost": 10
     },
     {
         "id": "6039",
         "name": "Cabal",
         "team": "Juventus",
         "role": "D",
-        "cost": 4
+        "cost": 3
     },
     {
         "id": "5520",
         "name": "Cambiaso",
         "team": "Juventus",
         "role": "D",
-        "cost": 8
+        "cost": 9
     },
     {
         "id": "7240",
@@ -998,11 +963,46 @@ export const playersDB = [
         "cost": 11
     },
     {
-        "id": "6990",
-        "name": "Veiga D.",
-        "team": "Lecce",
+        "id": "4925",
+        "name": "Carboni A.",
+        "team": "Monza",
+        "role": "D",
+        "cost": 12
+    },
+    {
+        "id": "1852",
+        "name": "Spinazzola",
+        "team": "Napoli",
+        "role": "D",
+        "cost": 11
+    },
+    {
+        "id": "5481",
+        "name": "Mazzocchi",
+        "team": "Venezia",
+        "role": "D",
+        "cost": 9
+    },
+    {
+        "id": "6664",
+        "name": "Delprato",
+        "team": "Parma",
+        "role": "D",
+        "cost": 18
+    },
+    {
+        "id": "7260",
+        "name": "Ziolkowski",
+        "team": "Monza",
         "role": "D",
         "cost": 10
+    },
+    {
+        "id": "6956",
+        "name": "Solet",
+        "team": "Udinese",
+        "role": "D",
+        "cost": 11
     },
     {
         "id": "5982",
@@ -1012,18 +1012,11 @@ export const playersDB = [
         "cost": 13
     },
     {
-        "id": "7069",
-        "name": "Fortini",
-        "team": "Torino",
+        "id": "7564",
+        "name": "Leysen F.",
+        "team": "Sassuolo",
         "role": "D",
-        "cost": 4
-    },
-    {
-        "id": "7580",
-        "name": "Sutalo J.",
-        "team": "Lazio",
-        "role": "D",
-        "cost": 7
+        "cost": 3
     },
     {
         "id": "6319",
@@ -1033,6 +1026,13 @@ export const playersDB = [
         "cost": 8
     },
     {
+        "id": "2525",
+        "name": "Darmian",
+        "team": "Bologna",
+        "role": "D",
+        "cost": 11
+    },
+    {
         "id": "2640",
         "name": "Kolasinac",
         "team": "Atalanta",
@@ -1040,15 +1040,29 @@ export const playersDB = [
         "cost": 10
     },
     {
+        "id": "554",
+        "name": "Zappacosta",
+        "team": "Atalanta",
+        "role": "D",
+        "cost": 12
+    },
+    {
         "id": "6042",
         "name": "Lucumì",
         "team": "Juventus",
         "role": "D",
-        "cost": 10
+        "cost": 9
     },
     {
         "id": "7268",
         "name": "Rodriguez Ju.",
+        "team": "Cagliari",
+        "role": "D",
+        "cost": 13
+    },
+    {
+        "id": "5701",
+        "name": "Obert",
         "team": "Cagliari",
         "role": "D",
         "cost": 13
@@ -1068,11 +1082,25 @@ export const playersDB = [
         "cost": 10
     },
     {
-        "id": "4925",
-        "name": "Carboni A.",
-        "team": "Monza",
+        "id": "6660",
+        "name": "Marcandalli",
+        "team": "Genoa",
         "role": "D",
-        "cost": 9
+        "cost": 11
+    },
+    {
+        "id": "5514",
+        "name": "Vasquez",
+        "team": "Genoa",
+        "role": "D",
+        "cost": 18
+    },
+    {
+        "id": "6990",
+        "name": "Veiga D.",
+        "team": "Lecce",
+        "role": "D",
+        "cost": 10
     },
     {
         "id": "6202",
@@ -1096,32 +1124,11 @@ export const playersDB = [
         "cost": 9
     },
     {
-        "id": "5481",
-        "name": "Mazzocchi",
-        "team": "Venezia",
-        "role": "D",
-        "cost": 9
-    },
-    {
         "id": "7235",
         "name": "Troilo",
         "team": "Parma",
         "role": "D",
         "cost": 11
-    },
-    {
-        "id": "6664",
-        "name": "Delprato",
-        "team": "Parma",
-        "role": "D",
-        "cost": 18
-    },
-    {
-        "id": "7529",
-        "name": "Koulierakis",
-        "team": "Roma",
-        "role": "D",
-        "cost": 7
     },
     {
         "id": "6672",
@@ -1138,18 +1145,11 @@ export const playersDB = [
         "cost": 6
     },
     {
-        "id": "6681",
-        "name": "Sagrado",
-        "team": "Venezia",
+        "id": "4994",
+        "name": "Vojvoda",
+        "team": "Udinese",
         "role": "D",
-        "cost": 2
-    },
-    {
-        "id": "5695",
-        "name": "Haps",
-        "team": "Venezia",
-        "role": "D",
-        "cost": 8
+        "cost": 11
     },
     {
         "id": "7154",
@@ -1159,11 +1159,18 @@ export const playersDB = [
         "cost": 5
     },
     {
-        "id": "7573",
-        "name": "Cinquegrano",
-        "team": "Sassuolo",
+        "id": "7069",
+        "name": "Fortini",
+        "team": "Torino",
         "role": "D",
-        "cost": 5
+        "cost": 4
+    },
+    {
+        "id": "7580",
+        "name": "Sutalo J.",
+        "team": "Lazio",
+        "role": "D",
+        "cost": 7
     },
     {
         "id": "256",
@@ -1173,18 +1180,11 @@ export const playersDB = [
         "cost": 11
     },
     {
-        "id": "554",
-        "name": "Zappacosta",
-        "team": "Atalanta",
-        "role": "D",
-        "cost": 12
-    },
-    {
         "id": "7219",
         "name": "Bernasconi",
         "team": "Atalanta",
         "role": "D",
-        "cost": 11
+        "cost": 5
     },
     {
         "id": "7326",
@@ -1201,25 +1201,11 @@ export const playersDB = [
         "cost": 5
     },
     {
-        "id": "5678",
-        "name": "Holm",
-        "team": "Bologna",
-        "role": "D",
-        "cost": 2
-    },
-    {
         "id": "4210",
         "name": "Mina",
         "team": "Cagliari",
         "role": "D",
         "cost": 11
-    },
-    {
-        "id": "5701",
-        "name": "Obert",
-        "team": "Cagliari",
-        "role": "D",
-        "cost": 13
     },
     {
         "id": "7014",
@@ -1243,6 +1229,13 @@ export const playersDB = [
         "cost": 6
     },
     {
+        "id": "5885",
+        "name": "Dodò",
+        "team": "Fiorentina",
+        "role": "D",
+        "cost": 5
+    },
+    {
         "id": "5757",
         "name": "Cittadini",
         "team": "Frosinone",
@@ -1250,18 +1243,11 @@ export const playersDB = [
         "cost": 10
     },
     {
-        "id": "6660",
-        "name": "Marcandalli",
-        "team": "Genoa",
-        "role": "D",
-        "cost": 11
-    },
-    {
         "id": "6766",
         "name": "Kelly L.",
         "team": "Juventus",
         "role": "D",
-        "cost": 10
+        "cost": 8
     },
     {
         "id": "7525",
@@ -1285,11 +1271,11 @@ export const playersDB = [
         "cost": 8
     },
     {
-        "id": "7260",
-        "name": "Ziolkowski",
-        "team": "Monza",
+        "id": "7529",
+        "name": "Koulierakis",
+        "team": "Roma",
         "role": "D",
-        "cost": 5
+        "cost": 7
     },
     {
         "id": "7526",
@@ -1297,13 +1283,6 @@ export const playersDB = [
         "team": "Torino",
         "role": "D",
         "cost": 4
-    },
-    {
-        "id": "4994",
-        "name": "Vojvoda",
-        "team": "Udinese",
-        "role": "D",
-        "cost": 11
     },
     {
         "id": "5527",
@@ -1320,11 +1299,18 @@ export const playersDB = [
         "cost": 7
     },
     {
-        "id": "4845",
-        "name": "Correia T.",
+        "id": "6681",
+        "name": "Sagrado",
         "team": "Venezia",
         "role": "D",
-        "cost": 7
+        "cost": 2
+    },
+    {
+        "id": "5695",
+        "name": "Haps",
+        "team": "Venezia",
+        "role": "D",
+        "cost": 8
     },
     {
         "id": "7329",
@@ -1332,6 +1318,20 @@ export const playersDB = [
         "team": "Sassuolo",
         "role": "D",
         "cost": 5
+    },
+    {
+        "id": "7573",
+        "name": "Cinquegrano",
+        "team": "Sassuolo",
+        "role": "D",
+        "cost": 5
+    },
+    {
+        "id": "4147",
+        "name": "Caleta-Car",
+        "team": "Sassuolo",
+        "role": "D",
+        "cost": 7
     },
     {
         "id": "4137",
@@ -1355,6 +1355,13 @@ export const playersDB = [
         "cost": 5
     },
     {
+        "id": "5678",
+        "name": "Holm",
+        "team": "Bologna",
+        "role": "D",
+        "cost": 2
+    },
+    {
         "id": "7483",
         "name": "Alhassane",
         "team": "Bologna",
@@ -1367,20 +1374,6 @@ export const playersDB = [
         "team": "Cagliari",
         "role": "D",
         "cost": 3
-    },
-    {
-        "id": "5885",
-        "name": "Dodò",
-        "team": "Fiorentina",
-        "role": "D",
-        "cost": 5
-    },
-    {
-        "id": "5424",
-        "name": "Amey",
-        "team": "Frosinone",
-        "role": "D",
-        "cost": 1
     },
     {
         "id": "7537",
@@ -1397,25 +1390,11 @@ export const playersDB = [
         "cost": 10
     },
     {
-        "id": "2263",
-        "name": "Lazzari",
-        "team": "Lazio",
-        "role": "D",
-        "cost": 3
-    },
-    {
         "id": "6632",
         "name": "Gaspar K.",
         "team": "Lecce",
         "role": "D",
         "cost": 8
-    },
-    {
-        "id": "4401",
-        "name": "Gabbia",
-        "team": "Milan",
-        "role": "D",
-        "cost": 7
     },
     {
         "id": "5273",
@@ -1430,6 +1409,13 @@ export const playersDB = [
         "team": "Monza",
         "role": "D",
         "cost": 1
+    },
+    {
+        "id": "7202",
+        "name": "Ndiaye",
+        "team": "Parma",
+        "role": "D",
+        "cost": 5
     },
     {
         "id": "7255",
@@ -1457,7 +1443,7 @@ export const playersDB = [
         "name": "Kristensen T.",
         "team": "Atalanta",
         "role": "D",
-        "cost": 10
+        "cost": 12
     },
     {
         "id": "5994",
@@ -1474,6 +1460,13 @@ export const playersDB = [
         "cost": 6
     },
     {
+        "id": "4845",
+        "name": "Correia T.",
+        "team": "Venezia",
+        "role": "D",
+        "cost": 7
+    },
+    {
         "id": "4664",
         "name": "Badiashile",
         "team": "Napoli",
@@ -1488,25 +1481,11 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "4147",
-        "name": "Caleta-Car",
-        "team": "Sassuolo",
-        "role": "D",
-        "cost": 7
-    },
-    {
         "id": "2169",
         "name": "Rodriguez R.",
         "team": "Torino",
         "role": "D",
         "cost": 6
-    },
-    {
-        "id": "6046",
-        "name": "Hien",
-        "team": "Atalanta",
-        "role": "D",
-        "cost": 8
     },
     {
         "id": "7068",
@@ -1537,11 +1516,25 @@ export const playersDB = [
         "cost": 9
     },
     {
+        "id": "5424",
+        "name": "Amey",
+        "team": "Frosinone",
+        "role": "D",
+        "cost": 1
+    },
+    {
         "id": "791",
         "name": "Sabelli",
         "team": "Genoa",
         "role": "D",
         "cost": 5
+    },
+    {
+        "id": "2263",
+        "name": "Lazzari",
+        "team": "Lazio",
+        "role": "D",
+        "cost": 3
     },
     {
         "id": "7182",
@@ -1551,18 +1544,11 @@ export const playersDB = [
         "cost": 4
     },
     {
-        "id": "7202",
-        "name": "Ndiaye",
-        "team": "Parma",
+        "id": "4401",
+        "name": "Gabbia",
+        "team": "Milan",
         "role": "D",
-        "cost": 5
-    },
-    {
-        "id": "6149",
-        "name": "Carboni F.",
-        "team": "Parma",
-        "role": "D",
-        "cost": 3
+        "cost": 7
     },
     {
         "id": "4374",
@@ -1593,13 +1579,6 @@ export const playersDB = [
         "cost": 8
     },
     {
-        "id": "5812",
-        "name": "Terracciano F.",
-        "team": "Milan",
-        "role": "D",
-        "cost": 2
-    },
-    {
         "id": "7615",
         "name": "Drobnic",
         "team": "Parma",
@@ -1607,11 +1586,25 @@ export const playersDB = [
         "cost": 1
     },
     {
+        "id": "7662",
+        "name": "Grandu",
+        "team": "Cagliari",
+        "role": "D",
+        "cost": 5
+    },
+    {
+        "id": "6046",
+        "name": "Hien",
+        "team": "Atalanta",
+        "role": "D",
+        "cost": 6
+    },
+    {
         "id": "5578",
         "name": "Kossounou",
         "team": "Atalanta",
         "role": "D",
-        "cost": 5
+        "cost": 4
     },
     {
         "id": "7125",
@@ -1712,6 +1705,13 @@ export const playersDB = [
         "cost": 3
     },
     {
+        "id": "6149",
+        "name": "Carboni F.",
+        "team": "Parma",
+        "role": "D",
+        "cost": 3
+    },
+    {
         "id": "6985",
         "name": "Candè",
         "team": "Sassuolo",
@@ -1775,6 +1775,13 @@ export const playersDB = [
         "cost": 1
     },
     {
+        "id": "5812",
+        "name": "Terracciano F.",
+        "team": "Milan",
+        "role": "D",
+        "cost": 2
+    },
+    {
         "id": "7604",
         "name": "Maye",
         "team": "Monza",
@@ -1810,18 +1817,18 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "7662",
-        "name": "Grandu",
-        "team": "Cagliari",
-        "role": "D",
-        "cost": 5
-    },
-    {
         "id": "2379",
         "name": "Rabiot",
         "team": "Milan",
         "role": "C",
         "cost": 240
+    },
+    {
+        "id": "2423",
+        "name": "Pulisic",
+        "team": "Milan",
+        "role": "C",
+        "cost": 215
     },
     {
         "id": "6875",
@@ -1831,11 +1838,11 @@ export const playersDB = [
         "cost": 225
     },
     {
-        "id": "2423",
-        "name": "Pulisic",
-        "team": "Milan",
+        "id": "632",
+        "name": "Zaccagni",
+        "team": "Lazio",
         "role": "C",
-        "cost": 215
+        "cost": 155
     },
     {
         "id": "7556",
@@ -1852,11 +1859,11 @@ export const playersDB = [
         "cost": 140
     },
     {
-        "id": "632",
-        "name": "Zaccagni",
-        "team": "Lazio",
+        "id": "2517",
+        "name": "De Bruyne",
+        "team": "Napoli",
         "role": "C",
-        "cost": 155
+        "cost": 85
     },
     {
         "id": "7472",
@@ -1873,18 +1880,39 @@ export const playersDB = [
         "cost": 145
     },
     {
-        "id": "2517",
-        "name": "De Bruyne",
-        "team": "Napoli",
-        "role": "C",
-        "cost": 85
-    },
-    {
         "id": "6372",
         "name": "Moreira",
         "team": "Milan",
         "role": "C",
         "cost": 110
+    },
+    {
+        "id": "7551",
+        "name": "Schmid",
+        "team": "Frosinone",
+        "role": "C",
+        "cost": 70
+    },
+    {
+        "id": "2848",
+        "name": "Frattesi",
+        "team": "Lazio",
+        "role": "C",
+        "cost": 153
+    },
+    {
+        "id": "4777",
+        "name": "McTominay",
+        "team": "Napoli",
+        "role": "C",
+        "cost": 170
+    },
+    {
+        "id": "5298",
+        "name": "Pobega",
+        "team": "Bologna",
+        "role": "C",
+        "cost": 23
     },
     {
         "id": "2167",
@@ -1901,67 +1929,11 @@ export const playersDB = [
         "cost": 82
     },
     {
-        "id": "2848",
-        "name": "Frattesi",
-        "team": "Lazio",
-        "role": "C",
-        "cost": 153
-    },
-    {
-        "id": "7551",
-        "name": "Schmid",
-        "team": "Frosinone",
-        "role": "C",
-        "cost": 70
-    },
-    {
-        "id": "184",
-        "name": "Bernardeschi",
-        "team": "Bologna",
-        "role": "C",
-        "cost": 38
-    },
-    {
-        "id": "4777",
-        "name": "McTominay",
-        "team": "Napoli",
-        "role": "C",
-        "cost": 170
-    },
-    {
-        "id": "7078",
-        "name": "Mastantuono",
-        "team": "Fiorentina",
-        "role": "C",
-        "cost": 60
-    },
-    {
-        "id": "5298",
-        "name": "Pobega",
-        "team": "Bologna",
-        "role": "C",
-        "cost": 23
-    },
-    {
-        "id": "4970",
-        "name": "Messias",
-        "team": "Genoa",
-        "role": "C",
-        "cost": 28
-    },
-    {
         "id": "1870",
         "name": "Barella",
         "team": "Inter",
         "role": "C",
         "cost": 68
-    },
-    {
-        "id": "152",
-        "name": "Zielinski",
-        "team": "Inter",
-        "role": "C",
-        "cost": 35
     },
     {
         "id": "7314",
@@ -1971,18 +1943,39 @@ export const playersDB = [
         "cost": 67
     },
     {
+        "id": "5422",
+        "name": "Zalewski",
+        "team": "Atalanta",
+        "role": "C",
+        "cost": 45
+    },
+    {
+        "id": "184",
+        "name": "Bernardeschi",
+        "team": "Bologna",
+        "role": "C",
+        "cost": 38
+    },
+    {
+        "id": "4970",
+        "name": "Messias",
+        "team": "Genoa",
+        "role": "C",
+        "cost": 28
+    },
+    {
+        "id": "152",
+        "name": "Zielinski",
+        "team": "Inter",
+        "role": "C",
+        "cost": 35
+    },
+    {
         "id": "6684",
         "name": "Ekkelenkamp",
         "team": "Udinese",
         "role": "C",
         "cost": 36
-    },
-    {
-        "id": "5422",
-        "name": "Zalewski",
-        "team": "Atalanta",
-        "role": "C",
-        "cost": 38
     },
     {
         "id": "5559",
@@ -2006,6 +1999,20 @@ export const playersDB = [
         "cost": 37
     },
     {
+        "id": "779",
+        "name": "Cristante",
+        "team": "Roma",
+        "role": "C",
+        "cost": 51
+    },
+    {
+        "id": "7078",
+        "name": "Mastantuono",
+        "team": "Fiorentina",
+        "role": "C",
+        "cost": 60
+    },
+    {
         "id": "7070",
         "name": "Sucic P.",
         "team": "Inter",
@@ -2020,20 +2027,6 @@ export const playersDB = [
         "cost": 12
     },
     {
-        "id": "779",
-        "name": "Cristante",
-        "team": "Roma",
-        "role": "C",
-        "cost": 51
-    },
-    {
-        "id": "7436",
-        "name": "Alajbegovic",
-        "team": "Juventus",
-        "role": "C",
-        "cost": 30
-    },
-    {
         "id": "5504",
         "name": "Coulibaly L.",
         "team": "Lecce",
@@ -2046,6 +2039,13 @@ export const playersDB = [
         "team": "Roma",
         "role": "C",
         "cost": 45
+    },
+    {
+        "id": "2766",
+        "name": "Zaniolo",
+        "team": "Udinese",
+        "role": "C",
+        "cost": 75
     },
     {
         "id": "6827",
@@ -2076,6 +2076,13 @@ export const playersDB = [
         "cost": 18
     },
     {
+        "id": "1933",
+        "name": "Mandragora",
+        "team": "Torino",
+        "role": "C",
+        "cost": 32
+    },
+    {
         "id": "6917",
         "name": "Masini",
         "team": "Frosinone",
@@ -2087,21 +2094,35 @@ export const playersDB = [
         "name": "Zhegrova",
         "team": "Juventus",
         "role": "C",
-        "cost": 20
+        "cost": 18
     },
     {
-        "id": "2766",
-        "name": "Zaniolo",
-        "team": "Udinese",
+        "id": "7436",
+        "name": "Alajbegovic",
+        "team": "Juventus",
         "role": "C",
-        "cost": 75
+        "cost": 25
+    },
+    {
+        "id": "4479",
+        "name": "Elmas",
+        "team": "Atalanta",
+        "role": "C",
+        "cost": 60
+    },
+    {
+        "id": "4973",
+        "name": "McKennie",
+        "team": "Juventus",
+        "role": "C",
+        "cost": 52
     },
     {
         "id": "6884",
         "name": "Conceicao",
         "team": "Juventus",
         "role": "C",
-        "cost": 40
+        "cost": 35
     },
     {
         "id": "2606",
@@ -2118,18 +2139,25 @@ export const playersDB = [
         "cost": 17
     },
     {
-        "id": "4479",
-        "name": "Elmas",
-        "team": "Atalanta",
+        "id": "2528",
+        "name": "Matic",
+        "team": "Sassuolo",
         "role": "C",
-        "cost": 45
+        "cost": 16
     },
     {
         "id": "1850",
         "name": "Kessiè",
         "team": "Atalanta",
         "role": "C",
-        "cost": 20
+        "cost": 22
+    },
+    {
+        "id": "5858",
+        "name": "Ferguson",
+        "team": "Bologna",
+        "role": "C",
+        "cost": 25
     },
     {
         "id": "7311",
@@ -2139,32 +2167,11 @@ export const playersDB = [
         "cost": 20
     },
     {
-        "id": "1933",
-        "name": "Mandragora",
-        "team": "Torino",
-        "role": "C",
-        "cost": 32
-    },
-    {
-        "id": "6020",
-        "name": "Ellertsson",
-        "team": "Genoa",
-        "role": "C",
-        "cost": 23
-    },
-    {
         "id": "5823",
         "name": "Baldanzi",
         "team": "Genoa",
         "role": "C",
         "cost": 16
-    },
-    {
-        "id": "4973",
-        "name": "McKennie",
-        "team": "Juventus",
-        "role": "C",
-        "cost": 50
     },
     {
         "id": "6191",
@@ -2174,20 +2181,6 @@ export const playersDB = [
         "cost": 18
     },
     {
-        "id": "6629",
-        "name": "Dele-Bashiru",
-        "team": "Lazio",
-        "role": "C",
-        "cost": 10
-    },
-    {
-        "id": "7203",
-        "name": "Jashari",
-        "team": "Milan",
-        "role": "C",
-        "cost": 25
-    },
-    {
         "id": "5131",
         "name": "Gilmour",
         "team": "Napoli",
@@ -2195,11 +2188,11 @@ export const playersDB = [
         "cost": 11
     },
     {
-        "id": "2528",
-        "name": "Matic",
-        "team": "Sassuolo",
+        "id": "4287",
+        "name": "Lobotka",
+        "team": "Napoli",
         "role": "C",
-        "cost": 16
+        "cost": 12
     },
     {
         "id": "7618",
@@ -2230,11 +2223,32 @@ export const playersDB = [
         "cost": 13
     },
     {
-        "id": "4287",
-        "name": "Lobotka",
-        "team": "Napoli",
+        "id": "6020",
+        "name": "Ellertsson",
+        "team": "Genoa",
+        "role": "C",
+        "cost": 23
+    },
+    {
+        "id": "6629",
+        "name": "Dele-Bashiru",
+        "team": "Lazio",
+        "role": "C",
+        "cost": 10
+    },
+    {
+        "id": "5500",
+        "name": "Cancellieri",
+        "team": "Lazio",
         "role": "C",
         "cost": 12
+    },
+    {
+        "id": "7203",
+        "name": "Jashari",
+        "team": "Milan",
+        "role": "C",
+        "cost": 25
     },
     {
         "id": "6677",
@@ -2251,32 +2265,11 @@ export const playersDB = [
         "cost": 10
     },
     {
-        "id": "4179",
-        "name": "Gonzalez N.",
-        "team": "Juventus",
-        "role": "C",
-        "cost": 21
-    },
-    {
-        "id": "7625",
-        "name": "Goncalves P.",
-        "team": "Fiorentina",
-        "role": "C",
-        "cost": 30
-    },
-    {
         "id": "5119",
         "name": "Samardzic",
         "team": "Atalanta",
         "role": "C",
-        "cost": 7
-    },
-    {
-        "id": "5858",
-        "name": "Ferguson",
-        "team": "Bologna",
-        "role": "C",
-        "cost": 25
+        "cost": 8
     },
     {
         "id": "6206",
@@ -2286,11 +2279,11 @@ export const playersDB = [
         "cost": 13
     },
     {
-        "id": "5500",
-        "name": "Cancellieri",
-        "team": "Lazio",
+        "id": "5998",
+        "name": "Zerbin",
+        "team": "Frosinone",
         "role": "C",
-        "cost": 12
+        "cost": 20
     },
     {
         "id": "7223",
@@ -2298,6 +2291,20 @@ export const playersDB = [
         "team": "Napoli",
         "role": "C",
         "cost": 10
+    },
+    {
+        "id": "4179",
+        "name": "Gonzalez N.",
+        "team": "Juventus",
+        "role": "C",
+        "cost": 15
+    },
+    {
+        "id": "7625",
+        "name": "Goncalves P.",
+        "team": "Fiorentina",
+        "role": "C",
+        "cost": 30
     },
     {
         "id": "795",
@@ -2311,14 +2318,21 @@ export const playersDB = [
         "name": "Ederson D.S.",
         "team": "Atalanta",
         "role": "C",
-        "cost": 25
+        "cost": 23
     },
     {
         "id": "4364",
         "name": "Gaetano",
         "team": "Atalanta",
         "role": "C",
-        "cost": 12
+        "cost": 10
+    },
+    {
+        "id": "6151",
+        "name": "Perrone",
+        "team": "Como",
+        "role": "C",
+        "cost": 20
     },
     {
         "id": "5800",
@@ -2328,18 +2342,11 @@ export const playersDB = [
         "cost": 10
     },
     {
-        "id": "5998",
-        "name": "Zerbin",
-        "team": "Frosinone",
+        "id": "2857",
+        "name": "Traorè Hj.",
+        "team": "Genoa",
         "role": "C",
-        "cost": 20
-    },
-    {
-        "id": "4892",
-        "name": "Saelemaekers",
-        "team": "Milan",
-        "role": "C",
-        "cost": 20
+        "cost": 23
     },
     {
         "id": "4856",
@@ -2347,6 +2354,13 @@ export const playersDB = [
         "team": "Milan",
         "role": "C",
         "cost": 15
+    },
+    {
+        "id": "2741",
+        "name": "Pessina",
+        "team": "Monza",
+        "role": "C",
+        "cost": 25
     },
     {
         "id": "7060",
@@ -2370,6 +2384,13 @@ export const playersDB = [
         "cost": 32
     },
     {
+        "id": "5674",
+        "name": "Basic",
+        "team": "Venezia",
+        "role": "C",
+        "cost": 13
+    },
+    {
         "id": "7624",
         "name": "Braganca",
         "team": "Torino",
@@ -2382,13 +2403,6 @@ export const playersDB = [
         "team": "Como",
         "role": "C",
         "cost": 14
-    },
-    {
-        "id": "6151",
-        "name": "Perrone",
-        "team": "Como",
-        "role": "C",
-        "cost": 20
     },
     {
         "id": "6908",
@@ -2405,18 +2419,32 @@ export const playersDB = [
         "cost": 8
     },
     {
-        "id": "2857",
-        "name": "Traorè Hj.",
+        "id": "5791",
+        "name": "Frendrup",
         "team": "Genoa",
         "role": "C",
-        "cost": 23
+        "cost": 15
     },
     {
         "id": "4911",
         "name": "Douglas Luiz",
         "team": "Juventus",
         "role": "C",
-        "cost": 21
+        "cost": 17
+    },
+    {
+        "id": "5457",
+        "name": "Maleh",
+        "team": "Lecce",
+        "role": "C",
+        "cost": 7
+    },
+    {
+        "id": "4892",
+        "name": "Saelemaekers",
+        "team": "Milan",
+        "role": "C",
+        "cost": 20
     },
     {
         "id": "5295",
@@ -2426,32 +2454,25 @@ export const playersDB = [
         "cost": 18
     },
     {
-        "id": "2741",
-        "name": "Pessina",
-        "team": "Monza",
-        "role": "C",
-        "cost": 15
-    },
-    {
-        "id": "6593",
-        "name": "Akinsanmiro",
-        "team": "Monza",
-        "role": "C",
-        "cost": 12
-    },
-    {
-        "id": "5878",
-        "name": "Colpani",
-        "team": "Monza",
-        "role": "C",
-        "cost": 6
-    },
-    {
         "id": "4220",
         "name": "Zambo Anguissa",
         "team": "Napoli",
         "role": "C",
         "cost": 16
+    },
+    {
+        "id": "5844",
+        "name": "Thorstvedt",
+        "team": "Sassuolo",
+        "role": "C",
+        "cost": 20
+    },
+    {
+        "id": "6170",
+        "name": "Gineitis",
+        "team": "Torino",
+        "role": "C",
+        "cost": 8
     },
     {
         "id": "6680",
@@ -2461,32 +2482,11 @@ export const playersDB = [
         "cost": 15
     },
     {
-        "id": "7198",
-        "name": "Piotrowski",
-        "team": "Udinese",
-        "role": "C",
-        "cost": 9
-    },
-    {
-        "id": "5674",
-        "name": "Basic",
-        "team": "Venezia",
-        "role": "C",
-        "cost": 13
-    },
-    {
         "id": "6994",
         "name": "Perez K.",
         "team": "Venezia",
         "role": "C",
         "cost": 17
-    },
-    {
-        "id": "5172",
-        "name": "Jones C.",
-        "team": "Inter",
-        "role": "C",
-        "cost": 14
     },
     {
         "id": "7628",
@@ -2496,6 +2496,27 @@ export const playersDB = [
         "cost": 8
     },
     {
+        "id": "5850",
+        "name": "Lovric",
+        "team": "Udinese",
+        "role": "C",
+        "cost": 12
+    },
+    {
+        "id": "6844",
+        "name": "Rowe",
+        "team": "Atalanta",
+        "role": "C",
+        "cost": 17
+    },
+    {
+        "id": "4260",
+        "name": "Winks",
+        "team": "Cagliari",
+        "role": "C",
+        "cost": 12
+    },
+    {
         "id": "4465",
         "name": "Fagioli",
         "team": "Fiorentina",
@@ -2503,25 +2524,18 @@ export const playersDB = [
         "cost": 15
     },
     {
-        "id": "5791",
-        "name": "Frendrup",
-        "team": "Genoa",
+        "id": "6593",
+        "name": "Akinsanmiro",
+        "team": "Monza",
         "role": "C",
-        "cost": 15
+        "cost": 10
     },
     {
-        "id": "2529",
-        "name": "Mkhitaryan",
-        "team": "Inter",
+        "id": "5878",
+        "name": "Colpani",
+        "team": "Monza",
         "role": "C",
-        "cost": 12
-    },
-    {
-        "id": "5457",
-        "name": "Maleh",
-        "team": "Lecce",
-        "role": "C",
-        "cost": 7
+        "cost": 4
     },
     {
         "id": "6898",
@@ -2545,11 +2559,25 @@ export const playersDB = [
         "cost": 5
     },
     {
-        "id": "5850",
-        "name": "Lovric",
+        "id": "5888",
+        "name": "Casadei",
+        "team": "Torino",
+        "role": "C",
+        "cost": 8
+    },
+    {
+        "id": "7198",
+        "name": "Piotrowski",
         "team": "Udinese",
         "role": "C",
-        "cost": 12
+        "cost": 9
+    },
+    {
+        "id": "5172",
+        "name": "Jones C.",
+        "team": "Inter",
+        "role": "C",
+        "cost": 14
     },
     {
         "id": "22",
@@ -2559,11 +2587,11 @@ export const playersDB = [
         "cost": 9
     },
     {
-        "id": "6844",
-        "name": "Rowe",
+        "id": "2077",
+        "name": "Pasalic",
         "team": "Atalanta",
         "role": "C",
-        "cost": 15
+        "cost": 12
     },
     {
         "id": "2765",
@@ -2573,29 +2601,8 @@ export const playersDB = [
         "cost": 20
     },
     {
-        "id": "4260",
-        "name": "Winks",
-        "team": "Cagliari",
-        "role": "C",
-        "cost": 12
-    },
-    {
-        "id": "6815",
-        "name": "Fadera",
-        "team": "Cagliari",
-        "role": "C",
-        "cost": 8
-    },
-    {
         "id": "7464",
         "name": "Oulai",
-        "team": "Fiorentina",
-        "role": "C",
-        "cost": 7
-    },
-    {
-        "id": "4947",
-        "name": "Brescianini",
         "team": "Fiorentina",
         "role": "C",
         "cost": 7
@@ -2608,39 +2615,11 @@ export const playersDB = [
         "cost": 8
     },
     {
-        "id": "827",
-        "name": "Locatelli",
-        "team": "Juventus",
+        "id": "2529",
+        "name": "Mkhitaryan",
+        "team": "Inter",
         "role": "C",
-        "cost": 15
-    },
-    {
-        "id": "6015",
-        "name": "Berisha M.",
-        "team": "Lecce",
-        "role": "C",
-        "cost": 5
-    },
-    {
-        "id": "5844",
-        "name": "Thorstvedt",
-        "team": "Sassuolo",
-        "role": "C",
-        "cost": 20
-    },
-    {
-        "id": "6170",
-        "name": "Gineitis",
-        "team": "Torino",
-        "role": "C",
-        "cost": 8
-    },
-    {
-        "id": "5888",
-        "name": "Casadei",
-        "team": "Torino",
-        "role": "C",
-        "cost": 8
+        "cost": 12
     },
     {
         "id": "5507",
@@ -2650,18 +2629,18 @@ export const playersDB = [
         "cost": 12
     },
     {
+        "id": "7146",
+        "name": "Tourè I.",
+        "team": "Monza",
+        "role": "C",
+        "cost": 10
+    },
+    {
         "id": "7619",
         "name": "Monteiro J.",
         "team": "Lecce",
         "role": "C",
         "cost": 9
-    },
-    {
-        "id": "2077",
-        "name": "Pasalic",
-        "team": "Atalanta",
-        "role": "C",
-        "cost": 11
     },
     {
         "id": "6895",
@@ -2678,11 +2657,11 @@ export const playersDB = [
         "cost": 12
     },
     {
-        "id": "7129",
-        "name": "Rodriguez Je.",
-        "team": "Como",
+        "id": "6815",
+        "name": "Fadera",
+        "team": "Cagliari",
         "role": "C",
-        "cost": 11
+        "cost": 8
     },
     {
         "id": "6294",
@@ -2692,6 +2671,13 @@ export const playersDB = [
         "cost": 12
     },
     {
+        "id": "4947",
+        "name": "Brescianini",
+        "team": "Fiorentina",
+        "role": "C",
+        "cost": 7
+    },
+    {
         "id": "6506",
         "name": "Fini ",
         "team": "Frosinone",
@@ -2699,11 +2685,25 @@ export const playersDB = [
         "cost": 6
     },
     {
+        "id": "827",
+        "name": "Locatelli",
+        "team": "Juventus",
+        "role": "C",
+        "cost": 15
+    },
+    {
         "id": "4459",
         "name": "Rovella",
         "team": "Lazio",
         "role": "C",
         "cost": 13
+    },
+    {
+        "id": "6015",
+        "name": "Berisha M.",
+        "team": "Lecce",
+        "role": "C",
+        "cost": 5
     },
     {
         "id": "5319",
@@ -2720,6 +2720,13 @@ export const playersDB = [
         "cost": 8
     },
     {
+        "id": "6024",
+        "name": "Sulemana I.",
+        "team": "Sassuolo",
+        "role": "C",
+        "cost": 5
+    },
+    {
         "id": "1871",
         "name": "Deiola",
         "team": "Cagliari",
@@ -2732,6 +2739,13 @@ export const playersDB = [
         "team": "Como",
         "role": "C",
         "cost": 8
+    },
+    {
+        "id": "7129",
+        "name": "Rodriguez Je.",
+        "team": "Como",
+        "role": "C",
+        "cost": 11
     },
     {
         "id": "6903",
@@ -2773,12 +2787,12 @@ export const playersDB = [
         "name": "Colombo L.",
         "team": "Monza",
         "role": "C",
-        "cost": 3
+        "cost": 7
     },
     {
-        "id": "6218",
-        "name": "Oristanio",
-        "team": "Torino",
+        "id": "7138",
+        "name": "Ordonez C.",
+        "team": "Parma",
         "role": "C",
         "cost": 6
     },
@@ -2804,25 +2818,11 @@ export const playersDB = [
         "cost": 10
     },
     {
-        "id": "530",
-        "name": "Pellegrini Lo.",
-        "team": "Roma",
-        "role": "C",
-        "cost": 10
-    },
-    {
         "id": "5680",
         "name": "Sarr P.",
         "team": "Juventus",
         "role": "C",
-        "cost": 12
-    },
-    {
-        "id": "6024",
-        "name": "Sulemana I.",
-        "team": "Sassuolo",
-        "role": "C",
-        "cost": 5
+        "cost": 9
     },
     {
         "id": "6054",
@@ -2830,13 +2830,6 @@ export const playersDB = [
         "team": "Bologna",
         "role": "C",
         "cost": 11
-    },
-    {
-        "id": "7357",
-        "name": "Lahdo",
-        "team": "Como",
-        "role": "C",
-        "cost": 1
     },
     {
         "id": "7409",
@@ -2867,11 +2860,18 @@ export const playersDB = [
         "cost": 6
     },
     {
-        "id": "7138",
-        "name": "Ordonez C.",
+        "id": "7276",
+        "name": "Cremaschi",
         "team": "Parma",
         "role": "C",
-        "cost": 6
+        "cost": 1
+    },
+    {
+        "id": "4349",
+        "name": "Nicolussi Caviglia",
+        "team": "Parma",
+        "role": "C",
+        "cost": 8
     },
     {
         "id": "6666",
@@ -2881,13 +2881,6 @@ export const playersDB = [
         "cost": 14
     },
     {
-        "id": "6005",
-        "name": "Ilkhan",
-        "team": "Torino",
-        "role": "C",
-        "cost": 4
-    },
-    {
         "id": "5007",
         "name": "Ilic",
         "team": "Lecce",
@@ -2895,11 +2888,11 @@ export const playersDB = [
         "cost": 6
     },
     {
-        "id": "7208",
-        "name": "Miller L.",
-        "team": "Udinese",
+        "id": "6218",
+        "name": "Oristanio",
+        "team": "Torino",
         "role": "C",
-        "cost": 7
+        "cost": 6
     },
     {
         "id": "7481",
@@ -2909,11 +2902,11 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "7146",
-        "name": "Tourè I.",
-        "team": "Monza",
+        "id": "530",
+        "name": "Pellegrini Lo.",
+        "team": "Roma",
         "role": "C",
-        "cost": 5
+        "cost": 10
     },
     {
         "id": "7608",
@@ -2937,6 +2930,13 @@ export const playersDB = [
         "cost": 6
     },
     {
+        "id": "7357",
+        "name": "Lahdo",
+        "team": "Como",
+        "role": "C",
+        "cost": 1
+    },
+    {
         "id": "6980",
         "name": "Venturino",
         "team": "Genoa",
@@ -2944,11 +2944,11 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "6410",
-        "name": "Kaba",
-        "team": "Lecce",
+        "id": "6503",
+        "name": "Stankovic A.",
+        "team": "Inter",
         "role": "C",
-        "cost": 1
+        "cost": 6
     },
     {
         "id": "7319",
@@ -2969,21 +2969,7 @@ export const playersDB = [
         "name": "Folorunsho",
         "team": "Monza",
         "role": "C",
-        "cost": 8
-    },
-    {
-        "id": "7276",
-        "name": "Cremaschi",
-        "team": "Parma",
-        "role": "C",
-        "cost": 1
-    },
-    {
-        "id": "4349",
-        "name": "Nicolussi Caviglia",
-        "team": "Parma",
-        "role": "C",
-        "cost": 8
+        "cost": 7
     },
     {
         "id": "7536",
@@ -3007,11 +2993,25 @@ export const playersDB = [
         "cost": 15
     },
     {
+        "id": "6005",
+        "name": "Ilkhan",
+        "team": "Torino",
+        "role": "C",
+        "cost": 4
+    },
+    {
         "id": "7183",
         "name": "Aboukhlal",
         "team": "Torino",
         "role": "C",
         "cost": 1
+    },
+    {
+        "id": "7208",
+        "name": "Miller L.",
+        "team": "Udinese",
+        "role": "C",
+        "cost": 7
     },
     {
         "id": "6212",
@@ -3032,7 +3032,7 @@ export const playersDB = [
         "name": "Mout",
         "team": "Monza",
         "role": "C",
-        "cost": 3
+        "cost": 1
     },
     {
         "id": "7579",
@@ -3091,13 +3091,6 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "6503",
-        "name": "Stankovic A.",
-        "team": "Inter",
-        "role": "C",
-        "cost": 6
-    },
-    {
         "id": "333",
         "name": "Cataldi",
         "team": "Lazio",
@@ -3108,6 +3101,13 @@ export const playersDB = [
         "id": "7345",
         "name": "Przyborek",
         "team": "Lazio",
+        "role": "C",
+        "cost": 1
+    },
+    {
+        "id": "6410",
+        "name": "Kaba",
+        "team": "Lecce",
         "role": "C",
         "cost": 1
     },
@@ -3144,7 +3144,7 @@ export const playersDB = [
         "name": "Forson O.",
         "team": "Monza",
         "role": "C",
-        "cost": 3
+        "cost": 1
     },
     {
         "id": "7571",
@@ -3207,7 +3207,7 @@ export const playersDB = [
         "name": "Krstovic",
         "team": "Atalanta",
         "role": "A",
-        "cost": 200
+        "cost": 225
     },
     {
         "id": "7017",
@@ -3224,6 +3224,13 @@ export const playersDB = [
         "cost": 140
     },
     {
+        "id": "5734",
+        "name": "Soulè",
+        "team": "Roma",
+        "role": "A",
+        "cost": 100
+    },
+    {
         "id": "7523",
         "name": "Varela G.",
         "team": "Monza",
@@ -3231,11 +3238,11 @@ export const playersDB = [
         "cost": 230
     },
     {
-        "id": "5734",
-        "name": "Soulè",
-        "team": "Roma",
+        "id": "6752",
+        "name": "Woltemade",
+        "team": "Juventus",
         "role": "A",
-        "cost": 100
+        "cost": 80
     },
     {
         "id": "6556",
@@ -3245,25 +3252,11 @@ export const playersDB = [
         "cost": 165
     },
     {
-        "id": "6752",
-        "name": "Woltemade",
-        "team": "Juventus",
-        "role": "A",
-        "cost": 70
-    },
-    {
         "id": "6530",
         "name": "Ghedjemis",
         "team": "Frosinone",
         "role": "A",
         "cost": 85
-    },
-    {
-        "id": "6052",
-        "name": "Hojlund",
-        "team": "Napoli",
-        "role": "A",
-        "cost": 120
     },
     {
         "id": "6646",
@@ -3294,32 +3287,11 @@ export const playersDB = [
         "cost": 23
     },
     {
-        "id": "6204",
-        "name": "Kvernadze",
-        "team": "Frosinone",
-        "role": "A",
-        "cost": 42
-    },
-    {
-        "id": "6397",
-        "name": "Ramos G.",
-        "team": "Milan",
+        "id": "6052",
+        "name": "Hojlund",
+        "team": "Napoli",
         "role": "A",
         "cost": 120
-    },
-    {
-        "id": "7023",
-        "name": "Pellegrino M.",
-        "team": "Fiorentina",
-        "role": "A",
-        "cost": 70
-    },
-    {
-        "id": "309",
-        "name": "Dybala",
-        "team": "Roma",
-        "role": "A",
-        "cost": 40
     },
     {
         "id": "2061",
@@ -3329,13 +3301,6 @@ export const playersDB = [
         "cost": 61
     },
     {
-        "id": "5995",
-        "name": "De Ketelaere",
-        "team": "Atalanta",
-        "role": "A",
-        "cost": 66
-    },
-    {
         "id": "5436",
         "name": "Raimondo",
         "team": "Frosinone",
@@ -3343,11 +3308,53 @@ export const playersDB = [
         "cost": 50
     },
     {
+        "id": "7023",
+        "name": "Pellegrino M.",
+        "team": "Fiorentina",
+        "role": "A",
+        "cost": 70
+    },
+    {
         "id": "7546",
         "name": "Robinson J.",
         "team": "Monza",
         "role": "A",
+        "cost": 43
+    },
+    {
+        "id": "5995",
+        "name": "De Ketelaere",
+        "team": "Atalanta",
+        "role": "A",
+        "cost": 64
+    },
+    {
+        "id": "6204",
+        "name": "Kvernadze",
+        "team": "Frosinone",
+        "role": "A",
+        "cost": 42
+    },
+    {
+        "id": "309",
+        "name": "Dybala",
+        "team": "Roma",
+        "role": "A",
         "cost": 40
+    },
+    {
+        "id": "6397",
+        "name": "Ramos G.",
+        "team": "Milan",
+        "role": "A",
+        "cost": 120
+    },
+    {
+        "id": "7120",
+        "name": "Lang",
+        "team": "Napoli",
+        "role": "A",
+        "cost": 27
     },
     {
         "id": "6572",
@@ -3364,6 +3371,13 @@ export const playersDB = [
         "cost": 20
     },
     {
+        "id": "6669",
+        "name": "Bonny",
+        "team": "Inter",
+        "role": "A",
+        "cost": 12
+    },
+    {
         "id": "5951",
         "name": "Kolo Muani",
         "team": "Juventus",
@@ -3371,11 +3385,11 @@ export const playersDB = [
         "cost": 60
     },
     {
-        "id": "7120",
-        "name": "Lang",
-        "team": "Napoli",
+        "id": "5882",
+        "name": "Mota",
+        "team": "Monza",
         "role": "A",
-        "cost": 27
+        "cost": 16
     },
     {
         "id": "6060",
@@ -3383,20 +3397,6 @@ export const playersDB = [
         "team": "Sassuolo",
         "role": "A",
         "cost": 38
-    },
-    {
-        "id": "5882",
-        "name": "Mota",
-        "team": "Monza",
-        "role": "A",
-        "cost": 17
-    },
-    {
-        "id": "531",
-        "name": "Berardi",
-        "team": "Sassuolo",
-        "role": "A",
-        "cost": 58
     },
     {
         "id": "7554",
@@ -3413,25 +3413,18 @@ export const playersDB = [
         "cost": 18
     },
     {
+        "id": "2137",
+        "name": "Scamacca",
+        "team": "Atalanta",
+        "role": "A",
+        "cost": 25
+    },
+    {
         "id": "7374",
         "name": "Mendy P.",
         "team": "Cagliari",
         "role": "A",
         "cost": 10
-    },
-    {
-        "id": "2097",
-        "name": "Kean",
-        "team": "Como",
-        "role": "A",
-        "cost": 15
-    },
-    {
-        "id": "6669",
-        "name": "Bonny",
-        "team": "Inter",
-        "role": "A",
-        "cost": 12
     },
     {
         "id": "6967",
@@ -3441,6 +3434,20 @@ export const playersDB = [
         "cost": 28
     },
     {
+        "id": "531",
+        "name": "Berardi",
+        "team": "Sassuolo",
+        "role": "A",
+        "cost": 58
+    },
+    {
+        "id": "2097",
+        "name": "Kean",
+        "team": "Como",
+        "role": "A",
+        "cost": 15
+    },
+    {
         "id": "7612",
         "name": "Bobcek",
         "team": "Frosinone",
@@ -3448,32 +3455,11 @@ export const playersDB = [
         "cost": 52
     },
     {
-        "id": "2137",
-        "name": "Scamacca",
-        "team": "Atalanta",
-        "role": "A",
-        "cost": 20
-    },
-    {
-        "id": "6434",
-        "name": "Yildiz",
+        "id": "2832",
+        "name": "Boga",
         "team": "Juventus",
         "role": "A",
-        "cost": 45
-    },
-    {
-        "id": "7001",
-        "name": "N'Dri",
-        "team": "Lecce",
-        "role": "A",
-        "cost": 11
-    },
-    {
-        "id": "5637",
-        "name": "Davis K.",
-        "team": "Udinese",
-        "role": "A",
-        "cost": 25
+        "cost": 14
     },
     {
         "id": "7484",
@@ -3483,18 +3469,32 @@ export const playersDB = [
         "cost": 21
     },
     {
+        "id": "5336",
+        "name": "Nzola",
+        "team": "Cagliari",
+        "role": "A",
+        "cost": 15
+    },
+    {
         "id": "4371",
         "name": "Raspadori",
         "team": "Atalanta",
         "role": "A",
-        "cost": 8
+        "cost": 7
     },
     {
-        "id": "2832",
-        "name": "Boga",
+        "id": "6434",
+        "name": "Yildiz",
         "team": "Juventus",
         "role": "A",
-        "cost": 18
+        "cost": 55
+    },
+    {
+        "id": "7001",
+        "name": "N'Dri",
+        "team": "Lecce",
+        "role": "A",
+        "cost": 11
     },
     {
         "id": "7347",
@@ -3511,67 +3511,11 @@ export const playersDB = [
         "cost": 8
     },
     {
-        "id": "5336",
-        "name": "Nzola",
-        "team": "Cagliari",
+        "id": "5637",
+        "name": "Davis K.",
+        "team": "Udinese",
         "role": "A",
-        "cost": 15
-    },
-    {
-        "id": "4359",
-        "name": "Piccoli",
-        "team": "Bologna",
-        "role": "A",
-        "cost": 11
-    },
-    {
-        "id": "7610",
-        "name": "Birligea",
-        "team": "Frosinone",
-        "role": "A",
-        "cost": 10
-    },
-    {
-        "id": "5694",
-        "name": "Beto",
-        "team": "Fiorentina",
-        "role": "A",
-        "cost": 12
-    },
-    {
-        "id": "6904",
-        "name": "Yeboah J.",
-        "team": "Venezia",
-        "role": "A",
-        "cost": 12
-    },
-    {
-        "id": "7602",
-        "name": "Fatah",
-        "team": "Lecce",
-        "role": "A",
-        "cost": 6
-    },
-    {
-        "id": "7620",
-        "name": "Zeballos",
-        "team": "Monza",
-        "role": "A",
-        "cost": 8
-    },
-    {
-        "id": "6675",
-        "name": "Dovbyk",
-        "team": "Bologna",
-        "role": "A",
-        "cost": 5
-    },
-    {
-        "id": "7351",
-        "name": "Santos A.",
-        "team": "Napoli",
-        "role": "A",
-        "cost": 14
+        "cost": 25
     },
     {
         "id": "7342",
@@ -3581,11 +3525,67 @@ export const playersDB = [
         "cost": 23
     },
     {
+        "id": "7610",
+        "name": "Birligea",
+        "team": "Frosinone",
+        "role": "A",
+        "cost": 10
+    },
+    {
+        "id": "7620",
+        "name": "Zeballos",
+        "team": "Monza",
+        "role": "A",
+        "cost": 10
+    },
+    {
+        "id": "4359",
+        "name": "Piccoli",
+        "team": "Bologna",
+        "role": "A",
+        "cost": 11
+    },
+    {
+        "id": "7602",
+        "name": "Fatah",
+        "team": "Lecce",
+        "role": "A",
+        "cost": 6
+    },
+    {
+        "id": "5694",
+        "name": "Beto",
+        "team": "Fiorentina",
+        "role": "A",
+        "cost": 12
+    },
+    {
+        "id": "6675",
+        "name": "Dovbyk",
+        "team": "Bologna",
+        "role": "A",
+        "cost": 5
+    },
+    {
+        "id": "6904",
+        "name": "Yeboah J.",
+        "team": "Venezia",
+        "role": "A",
+        "cost": 12
+    },
+    {
         "id": "4387",
         "name": "Adorante",
         "team": "Venezia",
         "role": "A",
         "cost": 19
+    },
+    {
+        "id": "7351",
+        "name": "Santos A.",
+        "team": "Napoli",
+        "role": "A",
+        "cost": 14
     },
     {
         "id": "6229",
@@ -3600,13 +3600,6 @@ export const playersDB = [
         "team": "Genoa",
         "role": "A",
         "cost": 9
-    },
-    {
-        "id": "4923",
-        "name": "Colombo",
-        "team": "Genoa",
-        "role": "A",
-        "cost": 10
     },
     {
         "id": "5029",
@@ -3630,11 +3623,11 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "7547",
-        "name": "Kevin Carlos",
-        "team": "Cagliari",
+        "id": "4923",
+        "name": "Colombo",
+        "team": "Genoa",
         "role": "A",
-        "cost": 3
+        "cost": 10
     },
     {
         "id": "7252",
@@ -3658,6 +3651,13 @@ export const playersDB = [
         "cost": 7
     },
     {
+        "id": "7547",
+        "name": "Kevin Carlos",
+        "team": "Cagliari",
+        "role": "A",
+        "cost": 3
+    },
+    {
         "id": "7623",
         "name": "Gnonto",
         "team": "Fiorentina",
@@ -3665,11 +3665,18 @@ export const playersDB = [
         "cost": 6
     },
     {
+        "id": "2103",
+        "name": "Pellegri",
+        "team": "Torino",
+        "role": "A",
+        "cost": 5
+    },
+    {
         "id": "2155",
         "name": "Cutrone",
         "team": "Monza",
         "role": "A",
-        "cost": 7
+        "cost": 8
     },
     {
         "id": "6831",
@@ -3700,27 +3707,6 @@ export const playersDB = [
         "cost": 1
     },
     {
-        "id": "7449",
-        "name": "Rrahmani Al.",
-        "team": "Venezia",
-        "role": "A",
-        "cost": 4
-    },
-    {
-        "id": "2103",
-        "name": "Pellegri",
-        "team": "Torino",
-        "role": "A",
-        "cost": 5
-    },
-    {
-        "id": "5918",
-        "name": "Sulemana K.",
-        "team": "Atalanta",
-        "role": "A",
-        "cost": 3
-    },
-    {
         "id": "7317",
         "name": "Trepy",
         "team": "Cagliari",
@@ -3732,7 +3718,7 @@ export const playersDB = [
         "name": "Ekhator",
         "team": "Juventus",
         "role": "A",
-        "cost": 4
+        "cost": 5
     },
     {
         "id": "6519",
@@ -3742,11 +3728,18 @@ export const playersDB = [
         "cost": 2
     },
     {
+        "id": "7449",
+        "name": "Rrahmani Al.",
+        "team": "Venezia",
+        "role": "A",
+        "cost": 4
+    },
+    {
         "id": "6145",
         "name": "Ngonge",
         "team": "Monza",
         "role": "A",
-        "cost": 5
+        "cost": 4
     },
     {
         "id": "7627",
@@ -3759,6 +3752,13 @@ export const playersDB = [
         "id": "7647",
         "name": "Esteban",
         "team": "Lecce",
+        "role": "A",
+        "cost": 3
+    },
+    {
+        "id": "5918",
+        "name": "Sulemana K.",
+        "team": "Atalanta",
         "role": "A",
         "cost": 3
     },
