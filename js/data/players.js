@@ -1,4 +1,4 @@
-export const playersLastUpdated = "2026-12-23T14:42:22Z";
+export const playersLastUpdated = "2026-12-30T14:55:35Z";
 
 export const playersSeason = 21;
 
@@ -3614,6 +3614,13 @@ export const playersDB = [
         "team": "Napoli",
         "role": "A",
         "cost": 5
+    },
+    {
+        "id": "7679",
+        "name": "Abraham P.",
+        "team": "Frosinone",
+        "role": "A",
+        "cost": 11
     },
     {
         "id": "6164",
