@@ -1,4 +1,4 @@
-export const playersLastUpdated = "2026-12-30T14:55:35Z";
+export const playersLastUpdated = "2026-12-31T15:07:45Z";
 
 export const playersSeason = 21;
 
@@ -1877,7 +1877,7 @@ export const playersDB = [
         "name": "De Bruyne",
         "team": "Napoli",
         "role": "C",
-        "cost": 70
+        "cost": 55
     },
     {
         "id": "7551",
@@ -2486,7 +2486,7 @@ export const playersDB = [
         "name": "Zambo Anguissa",
         "team": "Napoli",
         "role": "C",
-        "cost": 14
+        "cost": 10
     },
     {
         "id": "6680",
@@ -2494,6 +2494,13 @@ export const playersDB = [
         "team": "Udinese",
         "role": "C",
         "cost": 14
+    },
+    {
+        "id": "7686",
+        "name": "Andrè",
+        "team": "Napoli",
+        "role": "C",
+        "cost": 20
     },
     {
         "id": "6844",
@@ -3681,9 +3688,9 @@ export const playersDB = [
     {
         "id": "6215",
         "name": "Lucca",
-        "team": "Napoli",
+        "team": "Genoa",
         "role": "A",
-        "cost": 8
+        "cost": 20
     },
     {
         "id": "7213",
